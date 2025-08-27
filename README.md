@@ -1,73 +1,113 @@
-# Welcome to your Lovable project
+# ✨ Profile Card Studio
 
-## Project info
+Profile Card Studio is a stunning web-based tool that allows you to create **beautiful animated profile cards** with **glassmorphism effects**, customizable themes, smooth animations, and advanced export options. It’s perfect for developers, designers, and creators who want to showcase their personal brand in a modern and interactive way.
 
-**URL**: https://lovable.dev/projects/67ba8129-acbc-48c3-b017-e88869e083ac
+---
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+### 🔹 Core Highlights
 
-**Use Lovable**
+* **Live Preview** – See your profile card update instantly while editing.
+* **Multiple Themes** – Choose from 6 professionally designed themes.
+* **Advanced Export** – Export cards in PNG, JPG, or SVG format.
+* **Social Sharing** – Generate QR codes or share directly across platforms.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/67ba8129-acbc-48c3-b017-e88869e083ac) and start prompting.
+### 🎨 Card Themes
 
-Changes made via Lovable will be committed automatically to this repo.
+* **Modern Glass** – Minimal, transparent, and futuristic.
+* **Classic Elegant** – Warm, classy, and professional.
+* **Minimal Clean** – Simple, distraction-free layout.
+* **Gradient Flow** – Smooth gradient transitions.
+* **Neon Cyber** – Bright, neon-inspired futuristic design.
+* **Retro Wave** – Vibrant retro 80s look.
 
-**Use your preferred IDE**
+### ⚙️ Customization Options
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* **Colors**
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+  * Primary, Secondary, and Background color pickers.
+* **Typography**
 
-Follow these steps:
+  * Multiple font families and sizes to match your style.
+* **Effects**
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+  * Select animation styles (Subtle, Moderate, Intense).
+  * Enable/disable **Particles** and **Glow Effects**.
+* **Border Radius**
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+  * Choose from Small, Medium, or Large rounded corners.
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 👤 Profile Information
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+* **Basic Info**
 
-**Edit a file directly in GitHub**
+  * Full Name
+  * Avatar Image (URL or file upload)
+  * Tagline / Bio (with quick suggestions: Developer, Designer, Artist, etc.)
+* **Social Links**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+  * Website
+  * LinkedIn
+  * Twitter
+  * GitHub
+  * Instagram
 
-**Use GitHub Codespaces**
+### 📦 Export & Sharing
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+* **Export Card** – Save in PNG, JPG, or SVG.
+* **Generate QR Code** – Share your profile instantly via scannable code.
+* **Share Profile** – Directly share to social media.
 
-## What technologies are used for this project?
+### ✨ Advanced Features
 
-This project is built with:
+* 6 card layouts & themes.
+* Custom fonts and typography.
+* Multi-format export.
+* QR code generation.
+* Social media link integration.
+* Live theme switching and instant preview.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### 💡 Pro Tips
 
-## How can I deploy this project?
+* Use professional headshots for the best results.
+* Experiment with different color palettes and themes.
+* Add social links to make your card interactive.
+* Try different animation styles for unique effects.
+* Use QR codes for quick profile sharing.
+* Save your card for future edits.
 
-Simply open [Lovable](https://lovable.dev/projects/67ba8129-acbc-48c3-b017-e88869e083ac) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## 🛠️ Tech Stack
 
-Yes, you can!
+* **Frontend:** React.js + TailwindCSS (Glassmorphism UI)
+* **Animations:** Framer Motion / CSS animations
+* **Export:** Canvas & SVG rendering libraries
+* **QR Code:** QR Code Generator API / library
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
+## 🎯 Use Cases
+
+* Personal portfolio cards
+* Digital business cards
+* Quick profile sharing via QR
+* Stylish social media introductions
+* Event / hackathon identity cards
+
+---
+
+##  Contributing
+
+Contributions are always welcome! If you’d like to improve themes, add animations, or enhance features:
+
+1. Fork the repo
+2. Create a feature branch (`git checkout -b feature-name`)
+3. Commit your changes (`git commit -m 'Add some feature'`)
+4. Push to branch (`git push origin feature-name`)
+5. Open a Pull Request
+
+
+
+✨ **Profile Card Studio** – Showcase yourself with style!
